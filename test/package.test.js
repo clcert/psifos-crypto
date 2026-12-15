@@ -83,10 +83,13 @@ describe("API publica", () => {
   });
 
   it("los workers se importan sin un navegador", async () => {
-    // En un Worker real `onmessage` y `postMessage` son globales del scope.
-    globalThis.postMessage = () => {};
-    globalThis.onmessage = null;
+    // Vitest de cada app importa el worker como modulo normal (sin ?worker).
+    // Una asignacion suelta a `onmessage` revienta ahi con ReferenceError.
+    delete globalThis.onmessage;
     await expect(import("../src/workers/decrypt.worker.js")).resolves.toBeDefined();
+    expect(typeof globalThis.onmessage).toBe("function");
+    delete globalThis.onmessage;
     await expect(import("../src/workers/booth.worker.js")).resolves.toBeDefined();
+    expect(typeof globalThis.onmessage).toBe("function");
   });
 });

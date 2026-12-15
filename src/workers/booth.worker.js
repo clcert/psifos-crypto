@@ -249,7 +249,7 @@ function do_encrypt(message) {
 // b) an answer that needs encrypting
 // {'type': 'encrypt', 'q_num': 2, 'id': id, 'answer': answer_json}
 //
-onmessage = function (event) {
+globalThis.onmessage = function (event) {
   // dispatch to method
   if (event.data.type === "setup") {
     do_setup(event.data);

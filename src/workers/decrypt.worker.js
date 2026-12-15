@@ -134,7 +134,7 @@ function decryptEC(data) {
 /**
  * Init worker setting data
  */
-onmessage = function (event) {
+globalThis.onmessage = function (event) {
   const params = event.data.params;
   const trustee = event.data.trustee;
   const trustee_crypto = event.data.trustee_crypto;
