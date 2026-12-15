@@ -24,6 +24,12 @@ Primera versión como paquete. Reúne la crypto JS que estaba copiada en psifos-
   - el mensaje de error de conexión al enviar la desencriptación;
   - avisar por `setFeedbackMessage` cuando falla la desencriptación.
 - Se quitó de `Booth` el cifrado en el servidor (`$.post` a `/encrypt-ballot`, un endpoint que no existe) y la auditoría con plantillas jQuery que no se cargaban. Con eso el paquete deja de depender de jQuery.
+- Se quitó el código de Helios que ninguna app usaba:
+  - el `BigInt` sobre el applet de Java y el `BigIntDummy` (con `setBigInt` y `USE_SJCL`);
+  - `jsbn2.js` y `class.js`, que nadie importaba;
+  - los ayudantes de DOM (`UTILS.select_element_content`, `UTILS.open_window_with_content`, `UTILS.array_remove_value`, `BALLOT.pretty_choices` y `Heliosc.ui_logger`);
+  - el generador `java.security.SecureRandom` de `Random`, que estaba comentado.
+- `trusteeStep` también se publica en `@clcert/psifos-crypto/constants`, para que una vista lo use sin cargar la crypto.
 
 ### Correcciones
 

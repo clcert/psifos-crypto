@@ -12,6 +12,7 @@ Contiene:
   - `CheckSecretKey`: comprueba que el archivo de clave corresponde al custodio.
   - `Booth`: cabina, que cifra el voto y arma la papeleta.
 - **Workers** (`/workers/decrypt`, `/workers/booth`): el trabajo pesado corre fuera del hilo de la UI.
+- **Constantes** (`/constants`): `trusteeStep`, los pasos del custodio según el backend. Es un subpath aparte para que una vista pueda usarlas sin cargar la crypto.
 
 El backend en Python y la app móvil tienen su propia implementación. Su compatibilidad se fija con los vectores, que se generan en el backend.
 
@@ -59,15 +60,7 @@ window.onbeforeunload = (evt) => booth.onBeforeUnload(evt);
 
 ### Vite
 
-En las dos apps hay que excluir el paquete del pre-bundling de dependencias. Así `?worker` se resuelve sobre los archivos del paquete y las dependencias CommonJS se optimizan aparte:
-
-```js
-// vite.config.js
-optimizeDeps: {
-  exclude: ["@clcert/psifos-crypto"],
-  include: ["@clcert/psifos-crypto > lodash"],
-},
-```
+No hace falta configurar nada. En desarrollo Vite pre-empaqueta la entrada principal y resuelve `?worker` sobre los archivos del paquete; en el build salen dos chunks de worker. Está probado con Vite 8 (frontend) y Vite 7 (council).
 
 ## Desarrollo
 

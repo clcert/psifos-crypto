@@ -25,35 +25,6 @@ import { b64_sha256 } from "./sha2.js";
 export var UTILS = {};
 import _ from "lodash";
 
-UTILS.array_remove_value = function (arr, val) {
-  var new_arr = [];
-  _(arr).each(function (v, i) {
-    if (v !== val) {
-      new_arr.push(v);
-    }
-  });
-
-  return new_arr;
-};
-
-UTILS.select_element_content = function (element) {
-  var range;
-  if (window.getSelection) {
-    // FF, Safari, Opera
-    var sel = window.getSelection();
-    range = document.createRange();
-    range.selectNodeContents(element);
-    sel.removeAllRanges();
-    sel.addRange(range);
-  } else {
-    document.selection.empty();
-    range = document.body.createTextRange();
-    var el = new HELIOS.Election();
-    range.moveToElementText(el);
-    range.select();
-  }
-};
-
 // a progress tracker
 
 class PROGRESS {
@@ -173,36 +144,6 @@ HELIOS.Election.fromJSONObject = function (d) {
 
 HELIOS.Election.setup = function (election) {
   return HELIOS.Election.fromJSONObject(election);
-};
-
-// ballot handling
-export let BALLOT = {};
-
-BALLOT.pretty_choices = function (election, ballot) {
-  var questions = election.questions;
-  var answers = ballot.answers;
-
-  // process the answers
-  var choices = _(questions).map(function (q, q_num) {
-    return _(answers[q_num]).map(function (ans) {
-      return questions[q_num].answers[ans];
-    });
-  });
-
-  return choices;
-};
-
-// open up a new window and do something with it.
-UTILS.open_window_with_content = function (content, mime_type) {
-  if (!mime_type) mime_type = "text/plain";
-  if (BigInt.is_ie) {
-    let w = window.open("");
-    w.document.open(mime_type);
-    w.document.write(content);
-    w.document.close();
-  } else {
-    window.open("data:" + mime_type + "," + encodeURIComponent(content));
-  }
 };
 
 // generate an array of the first few plaintexts

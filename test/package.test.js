@@ -49,6 +49,14 @@ describe("API publica", () => {
     }
   });
 
+  it("./constants no arrastra la crypto", async () => {
+    const source = readFileSync(resolve(root, "src/constants.js"), "utf8");
+    expect(source).not.toMatch(/^\s*import\s/m);
+    const { trusteeStep } = await import("../src/constants.js");
+    expect(trusteeStep.decryptions_sent).toBe(6);
+    expect(Object.isFrozen(trusteeStep)).toBe(true);
+  });
+
   it("./zp expone las primitivas de Helios que usan las apps", async () => {
     const zp = await import("../src/zp/index.js");
     for (const name of ["BigInt", "BigInteger", "sjcl", "ElGamal", "HELIOS", "Heliosc", "Tally"]) {

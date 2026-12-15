@@ -1,11 +1,10 @@
 import { HELIOS, UTILS } from "../zp/helios.js";
 import _ from "lodash";
-import { BigInt, setBigInt, USE_SJCL } from "../zp/bigint.js";
+import { BigInt } from "../zp/bigint.js";
 import { b64_sha256 } from "../zp/sha2.js";
 import EncryptedAnswerFactory from "../zp/encypted-answers.js";
 import EncryptedVote from "../zp/encrypted-vote.js";
 import { ECEncryptedVote } from "../ec/ec-encrypted-vote.js";
-import { BigIntDummy } from "../zp/bigintDummy.js";
 import { sjcl } from "../zp/sjcl.js";
 
 const LEAVE_MESSAGE =
@@ -333,18 +332,11 @@ export class Booth {
    * @param {object} [electionMetadata]
    */
   init(electionData, electionMetadata) {
-    if (USE_SJCL) {
-      sjcl.random.startCollectors();
-    }
+    sjcl.random.startCollectors();
 
-    // we're asynchronous if we have SJCL and Worker
-    this.synchronous = !(USE_SJCL && typeof globalThis.Worker !== "undefined");
-
-    // we do in the browser only if it's asynchronous
+    // El voto se cifra en Web Workers; sin ellos, seal_ballot avisa que no se puede.
+    this.synchronous = typeof globalThis.Worker === "undefined";
     BigInt.in_browser = !this.synchronous;
-
-    // set up dummy bigint for fast parsing and serialization
-    if (!BigInt.in_browser) setBigInt(BigIntDummy);
 
     this.election_metadata = electionMetadata;
     this.setup_election(electionData, electionMetadata);

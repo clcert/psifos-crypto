@@ -1,33 +1,14 @@
 
 /*
- * Random Number generation, now uses the glue to Java
+ * Numeros aleatorios de Helios, tomados del generador de SJCL.
  */
 import { sjcl } from "./sjcl.js";
 import { BigInt } from "./bigint.js";
 
-
 export var Random = {};
-
-Random.GENERATOR = null;
-
-Random.setupGenerator = function() {
-  // no longer needed
-/*    if (Random.GENERATOR == null && !USE_SJCL) {
-	    if (BigInt.use_applet) {
-	      var foo = BigInt.APPLET.newSecureRandom();
-	      Random.GENERATOR = BigInt.APPLET.newSecureRandom();
-	    } else {
-	      // we do it twice because of some weird bug;
-	      var foo = new java.security.SecureRandom();
-	      Random.GENERATOR = new java.security.SecureRandom();
-	    }
-    }
-    */
-};
 
 Random.getRandomInteger = function(max) {
   var bit_length = max.bitLength();
-  Random.setupGenerator();
   var random;
   random = sjcl.random.randomWords(Math.ceil(bit_length / 32) + 2, 6);
   // we get a bit array instead of a BigInteger in this case

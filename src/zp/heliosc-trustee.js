@@ -104,15 +104,6 @@ export default class Heliosc {
   }
 
   // Logging
-  ui_logger(id) {
-    let main_div = document.getElementById(id);
-    let x = document.createElement("pre");
-    main_div.appendChild(x);
-    return function (s) {
-      x.appendChild(document.createTextNode(s + "\n"));
-    };
-  }
-
   // Validation of trustee certificates
   ui_validator_check(i) {
 
