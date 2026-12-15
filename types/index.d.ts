@@ -141,6 +141,8 @@ export class Booth {
   ec_mode: boolean;
   synchronous: boolean;
   started_p: boolean;
+  /** Una entrada por pregunta; null hasta que su worker termina de cifrar. */
+  encrypted_answers: unknown[];
   /** JSON de la papeleta cifrada, listo para /cast-vote. */
   encrypted_vote_json?: string;
   encrypted_ballot_hash?: string;
