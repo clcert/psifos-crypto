@@ -13,7 +13,7 @@ export interface TransportOptions {
   /** URL de psifos-backend-op, sin barra final. */
   baseUrl: string;
   /** Implementacion de fetch. Por defecto la global. */
-  fetch?: typeof fetch;
+  fetch?: (url: string, init?: RequestInit) => Promise<Response>;
   /** Por defecto "include": la cookie de sesion. */
   credentials?: RequestCredentials;
   /** Cabeceras extra en cada peticion. */
