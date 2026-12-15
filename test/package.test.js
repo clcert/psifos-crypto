@@ -24,6 +24,17 @@ describe("package.json", () => {
     }
   });
 
+  it("declara como efecto lateral solo lo que muta modulos ajenos o arranca un worker", () => {
+    // bigint.js agrega toJSONObject/fromJSONObject/fromInt al BigInteger de jsbn,
+    // que heliosc-trustee usa directo. Sin esta lista el bundler de cada app
+    // arrastra toda la crypto aunque la vista solo use la cabina.
+    expect(pkg.sideEffects).toEqual([
+      "./src/zp/bigint.js",
+      "./src/workers/*.js",
+      "./src/ec/benchmark.js",
+    ]);
+  });
+
   it("fija exactas las librerias de curvas y hashes", () => {
     expect(pkg.dependencies["@noble/curves"]).toMatch(/^\d+\.\d+\.\d+$/);
     expect(pkg.dependencies["@noble/hashes"]).toMatch(/^\d+\.\d+\.\d+$/);

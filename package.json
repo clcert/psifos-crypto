@@ -35,6 +35,11 @@
     "./workers/booth": "./src/workers/booth.worker.js",
     "./package.json": "./package.json"
   },
+  "sideEffects": [
+    "./src/zp/bigint.js",
+    "./src/workers/*.js",
+    "./src/ec/benchmark.js"
+  ],
   "files": [
     "src",
     "types",
