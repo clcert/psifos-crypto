@@ -150,6 +150,21 @@ describe("KeyGenerator.step_0 (generar y descargar la clave)", () => {
     expect(kg.generateKeyPair()).toBe(false);
     expect(onError).toHaveBeenCalledWith(expect.objectContaining({ message: "sin entropia" }));
   });
+
+  it("no descarga un archivo de clave si no se pudo generar el par", async () => {
+    const saveKeyFile = vi.fn(() => false);
+    const { kg, calls } = makeKeyGenerator(trusteeRoutes(ecParams()), { saveKeyFile, onError: () => {} });
+    await kg.initParams();
+    kg.ec.generateSeed = () => {
+      throw new Error("sin entropia");
+    };
+
+    kg.step_0();
+
+    expect(saveKeyFile).not.toHaveBeenCalled();
+    expect(calls.setSecretKey).toBeUndefined();
+    expect(calls.setDownloadFallbackContent).toBeUndefined();
+  });
 });
 
 describe("KeyGenerator.checkSk", () => {

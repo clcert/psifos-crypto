@@ -317,7 +317,9 @@ export default class KeyGenerator extends Crypto {
      */
 
     this.reactFunction("onKeyGenerationStart");
-    this.generateKeyPair();
+    // Sin par de claves no hay nada que descargar: se avisa por onError y se
+    // corta aqui, en vez de entregar un archivo con la clave vacia.
+    if (!this.generateKeyPair()) return;
     this.downloadSkToFile(
       "trustee_key_" +
         this.trustee.username +

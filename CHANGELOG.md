@@ -34,4 +34,5 @@ Primera versión como paquete. Reúne la crypto JS que estaba copiada en psifos-
 ### Correcciones
 
 - `KeyGenerator.checkSk` rechazaba la clave correcta de un custodio EC al recargar la página, porque la verificaba por el camino Z_p.
+- `KeyGenerator.step_0` descargaba un archivo con la clave vacía cuando fallaba la generación del par. Ahora avisa por `onError` y se detiene.
 - Para el council: el worker de la cabina leía `closed_options` y `excluding_groups`, que el backend ya no envía. Además, registraba en consola las respuestas del votante en claro.
