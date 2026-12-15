@@ -1,0 +1,33 @@
+name: publish
+
+# Publica en npm al crear un tag vX.Y.Z sobre main. Usa trusted publishing
+# (OIDC): no hay token de npm guardado en el repo. Antes del primer uso, un
+# mantenedor de la organizacion clcert en npmjs debe registrar este repo y este
+# workflow como publicador de confianza del paquete.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: npm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - name: El tag coincide con package.json
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          test "v${version}" = "${GITHUB_REF_NAME}" || { echo "tag ${GITHUB_REF_NAME} != v${version}"; exit 1; }
+      - run: npm ci
+      - run: npm test
+      - run: npm run typecheck
+      - run: npm publish --provenance --access public

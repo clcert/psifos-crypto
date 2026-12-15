@@ -1,0 +1,160 @@
+{
+  "curve": "ed25519",
+  "disjunctive": [
+    {
+      "challenge": "0ec7bbc9893f9fcd38cb57c8b7a281f7db59d2edf16a253a3a70d3146843ea48",
+      "commitments": [
+        {
+          "A": "5866666666666666666666666666666666666666666666666666666666666666",
+          "B": "c9a3f86aae465f0e56513864510f3997561fa2c9e85ea21dc2292309f3cd6022"
+        }
+      ],
+      "label": "un commitment"
+    },
+    {
+      "challenge": "00179b0b11d3946f9707dfc4fb68a9731bcf0bbaf1416a887ce7a853c5b965e4",
+      "commitments": [
+        {
+          "A": "5866666666666666666666666666666666666666666666666666666666666666",
+          "B": "c9a3f86aae465f0e56513864510f3997561fa2c9e85ea21dc2292309f3cd6022"
+        },
+        {
+          "A": "d4b4f5784868c3020403246717ec169ff79e26608ea126a1ab69ee77d1b16712",
+          "B": "2f1132ca61ab38dff00f2fea3228f24c6c71d58085b80e47e19515cb27e8d047"
+        }
+      ],
+      "label": "dos commitments"
+    },
+    {
+      "challenge": "09f4e62fa85672504aba8519e6bd327c34bef466d4a357144084d33c795d3a12",
+      "commitments": [
+        {
+          "A": "d4b4f5784868c3020403246717ec169ff79e26608ea126a1ab69ee77d1b16712",
+          "B": "2f1132ca61ab38dff00f2fea3228f24c6c71d58085b80e47e19515cb27e8d047"
+        },
+        {
+          "A": "5866666666666666666666666666666666666666666666666666666666666666",
+          "B": "c9a3f86aae465f0e56513864510f3997561fa2c9e85ea21dc2292309f3cd6022"
+        }
+      ],
+      "label": "orden invertido"
+    },
+    {
+      "challenge": "0d95d361b69733019af579f54063d3bba5f8c32523ab874a0e0d8a23a93f8876",
+      "commitments": [
+        {
+          "A": "0100000000000000000000000000000000000000000000000000000000000000",
+          "B": "5866666666666666666666666666666666666666666666666666666666666666"
+        }
+      ],
+      "label": "con la identidad"
+    },
+    {
+      "challenge": "0ac59ffee36363d9448e1dab41ae6ebfda4a58c0a1f891def54c9d68427a73ee",
+      "commitments": [
+        {
+          "A": "5866666666666666666666666666666666666666666666666666666666666666",
+          "B": "1337036ac32d8f30d4589c3c1c595812ce0fff40e37c6f5a97ab213f318290ad"
+        },
+        {
+          "A": "c9a3f86aae465f0e56513864510f3997561fa2c9e85ea21dc2292309f3cd6022",
+          "B": "f9e42d2edc81d23367967352b47e4856b82578634e6c1de72280ce8b60ce70c0"
+        },
+        {
+          "A": "d4b4f5784868c3020403246717ec169ff79e26608ea126a1ab69ee77d1b16712",
+          "B": "801f40eaaee1ef8723279a28b2cf4037b889dad222604678748b53ed0db0db92"
+        },
+        {
+          "A": "2f1132ca61ab38dff00f2fea3228f24c6c71d58085b80e47e19515cb27e8d047",
+          "B": "39289c8998fd69835c26b619e89848a7bf02b7cb7ad1ba1581cbc4506f2550ce"
+        },
+        {
+          "A": "edc876d6831fd2105d0b4389ca2e283166469289146e2ce06faefe98b22548df",
+          "B": "df5c2eadc44c6d94a19a9aa118afe5ac3193d26401f76251f522ff042dfbcb92"
+        }
+      ],
+      "label": "cinco commitments"
+    },
+    {
+      "challenge": "04ab9060157fccd896bd2d6527411bb2229508a2f686043f60fcdc70d047e25f",
+      "commitments": [
+        {
+          "A": "c9a3f86aae465f0e56513864510f3997561fa2c9e85ea21dc2292309f3cd6022",
+          "B": "d4b4f5784868c3020403246717ec169ff79e26608ea126a1ab69ee77d1b16712"
+        }
+      ],
+      "label": "SHA-256 crudo >= N (obliga a reducir)",
+      "raw_digest_exceeds_order": true
+    }
+  ],
+  "domain_separator": "psifos/ecc/v1/",
+  "ecies_kdf": [
+    {
+      "ephemeral": "d4b4f5784868c3020403246717ec169ff79e26608ea126a1ab69ee77d1b16712",
+      "key": "4b9ec5bcd52dd4e231463b09def72402dbb18e9c8e57f7d15964e058a243b658",
+      "shared": "1337036ac32d8f30d4589c3c1c595812ce0fff40e37c6f5a97ab213f318290ad"
+    }
+  ],
+  "modular_subtraction": [
+    {
+      "difference": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec",
+      "minuend": "0000000000000000000000000000000000000000000000000000000000000001",
+      "subtrahend": "0000000000000000000000000000000000000000000000000000000000000002"
+    },
+    {
+      "difference": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec",
+      "minuend": "0000000000000000000000000000000000000000000000000000000000000000",
+      "subtrahend": "0000000000000000000000000000000000000000000000000000000000000001"
+    },
+    {
+      "difference": "0000000000000000000000000000000000000000000000000000000000000006",
+      "minuend": "0000000000000000000000000000000000000000000000000000000000000005",
+      "subtrahend": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec"
+    }
+  ],
+  "order": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec",
+  "reduction": [
+    {
+      "digest": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "label": "digest todo unos (desborda N en cualquier curva)",
+      "reduced": "0ffffffffffffffffffffffffffffffec6ef5bf4737dcf70d6ec31748d98951c"
+    },
+    {
+      "digest": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ed",
+      "label": "digest = N (debe reducir a 0)",
+      "reduced": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "digest": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ee",
+      "label": "digest = N + 1 (debe reducir a 1)",
+      "reduced": "0000000000000000000000000000000000000000000000000000000000000001"
+    },
+    {
+      "digest": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec",
+      "label": "digest = N - 1 (no se toca)",
+      "reduced": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec"
+    }
+  ],
+  "sign": [
+    {
+      "challenge": "0882f788d6157c555cb1b93de6e1048728e886e0263d8b9b61b4710f5c3d4942",
+      "commitment": "edc876d6831fd2105d0b4389ca2e283166469289146e2ce06faefe98b22548df",
+      "message": "certificate|1|aa|bb"
+    },
+    {
+      "challenge": "088a2bb8e62a6231d4a1ccc7d2cd47d47594475ee2b5d0c8b9e613bcd5780e30",
+      "commitment": "edc876d6831fd2105d0b4389ca2e283166469289146e2ce06faefe98b22548df",
+      "message": "coef|2|0|cc"
+    },
+    {
+      "challenge": "006402a45487097d011169398c298acf05ddd73e96157d7a7d22a5cc496fe6df",
+      "commitment": "edc876d6831fd2105d0b4389ca2e283166469289146e2ce06faefe98b22548df",
+      "message": "point|1|2|dd|ee"
+    },
+    {
+      "challenge": "0d327d4fdac95fe368815107487f762494e994b39dcf59d94659627ad8bd97ff",
+      "commitment": "edc876d6831fd2105d0b4389ca2e283166469289146e2ce06faefe98b22548df",
+      "message": ""
+    }
+  ]
+}

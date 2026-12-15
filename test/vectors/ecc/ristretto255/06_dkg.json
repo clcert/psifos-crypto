@@ -1,0 +1,157 @@
+{
+  "curve": "ristretto255",
+  "election_public_key": "964b98646b11d470af6b41b5463fe3132fddb47fa153490f96acad41caeb7a1a",
+  "params": {
+    "crypto_system": "EC",
+    "curve": "ristretto255",
+    "g": "e2f2ae0a6abc4e71a884a961c500515f58e30b6aa582dd8db6a65945e08d2d76",
+    "l": 3,
+    "n": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec",
+    "t": 1
+  },
+  "threshold": 1,
+  "total_trustees": 3,
+  "trustees": [
+    {
+      "certificate": {
+        "crypto_system": "EC",
+        "encryption_key": "ee23976ef80577154676b07ad9b1ab39b13c597ac76a97df7c045439bac77d7e",
+        "signature": {
+          "challenge": "0ec1aa089f9001e446b715fd2e36293b7405ad121f0cc64a90b5594c02c84484",
+          "response": "00dfbc19cbce3876055682d90332dedcc1d06804b8e067301c42a0ef786dcf62"
+        },
+        "signature_key": "1a655e97a54670979e4e379677a5c8fccd37724f21f2123a9bbb6ba2fb24d23b"
+      },
+      "certificate_nonce": "0f8d00556828939a17075636b2023ee73f88fb97e90cb66340b2da112394ed9b",
+      "coefficient_nonces": [
+        "01fd1a4c42b71f1c673d5792185d4f60494d82d434302c8c1fbc9262ef2c5d13",
+        "03d1087b681ee43622972470b1b8233d52385d0d09e1a5e5f67ad3b33e70fe69"
+      ],
+      "coefficients": [
+        {
+          "coefficient": "14dbdc7154422484177f6b0bd969114308e4636d5ede9e4bb9cf301faff24d73",
+          "signature": {
+            "challenge": "03d6a79cd27fb4208003e719030de382fe528a4b993a377441fdef8faf9407ea",
+            "response": "080df23d15f7cab4af8b6878f8c043b6bcf5ee0a904d953cf0f81dc441717e37"
+          }
+        },
+        {
+          "coefficient": "04ffd3ce4ad67b783ed71d31db58935b54dc84a488fe850589edde1651224302",
+          "signature": {
+            "challenge": "09377527bb76292eb90f7e26b189b3a408196afb072330ccdfad9f97661ce65d",
+            "response": "0ba34a22e694e461a5fa22a0c0f270dc3ada8ff5a459626e8c38f8e56885c6de"
+          }
+        }
+      ],
+      "encryption_key": "ee23976ef80577154676b07ad9b1ab39b13c597ac76a97df7c045439bac77d7e",
+      "scalars": [
+        "0eb8adfb53eebf682796d77ae0b6a3ee464bcc439d01842516a72d3b4f1d76ee",
+        "07f6e5b2690b0c6b13e926eff95f1d8da7f4fb7caa8cc7088fa5985955e5ac81"
+      ],
+      "secret": "020942871236feb035f1e912ab8cd4f502aff79a03b26b3e376cc78c2426e385",
+      "seed": "0101010101010101010101010101010101010101010101010101010101010101",
+      "shares_sent": {
+        "1": "06af93adbcf9cbd33b7ffe6ada15c17bd961cde1a496ae574e3a627a480d4f82",
+        "2": "0ea679602604d83e4f69255ad374df098156c95e4f23755fdddffad39df2fc03",
+        "3": "069d5f128f0fe4a963524c4accd3fc97146ccafc56b89f921573301296e2d497"
+      },
+      "signature_key": "1a655e97a54670979e4e379677a5c8fccd37724f21f2123a9bbb6ba2fb24d23b",
+      "trustee_id": 1,
+      "verification_key": "00c8efa23ca5020896a49ea34eea9a2b04b02949ca8809270a774e27d14ab72d"
+    },
+    {
+      "certificate": {
+        "crypto_system": "EC",
+        "encryption_key": "c2cc9447ef7d2345f3f8298392c33ffd6de5a372df2d251c2cfaa59b96b1f432",
+        "signature": {
+          "challenge": "03395b278528b97bd9dc4215bd01f8d29cac4b68a67f4a26ef60fc71738312ce",
+          "response": "03b5182557c5fae06577ab2cb48ea386bab228d2ad317cb1877a65822d892a3a"
+        },
+        "signature_key": "ca058f84c0592fe16152a9670bda804fc05a978dc62ff8b71ef04e1298f29f3e"
+      },
+      "certificate_nonce": "0bf082e425ea68bbd9c91a564ae130890abb5fa76c445d127fb90d9c233c8f60",
+      "coefficient_nonces": [
+        "0220c25d2382c1887df02b8e7c11e38c38c7ef7a1de41b6e81421d0195e68e7d",
+        "0cb55e5d668d4cb71846d0b0962acc9b9b63801c93f302a55c7cdd28d97ffeee"
+      ],
+      "coefficients": [
+        {
+          "coefficient": "90ca8b11346a52358f03165b26820916496161d5c7b12b4e2b75fa10e8593a7b",
+          "signature": {
+            "challenge": "0442cc9f254d9cecb97874aa2ac74fa2a84382aae9979fd5f6d9e8a04cb67a46",
+            "response": "02b855f859f39d88f40885242b425aafee889dea92806bb922ffb43724cc808f"
+          }
+        },
+        {
+          "coefficient": "929a4d163516b4ab874dc24a9a163d42db661c8a6ee48cbb04f354c44af23600",
+          "signature": {
+            "challenge": "0df734b8a4d23c70282da73967dc9bf87023c9408347137e5770178b6adbe426",
+            "response": "0927df0b807452a33cc2bc7936cfe5f7d3e0d297d61f7955ba7c69ca3e39094b"
+          }
+        }
+      ],
+      "encryption_key": "c2cc9447ef7d2345f3f8298392c33ffd6de5a372df2d251c2cfaa59b96b1f432",
+      "scalars": [
+        "05cdb95ea6fc250f9c84f59665423863cbc5f07e42fccad311cfd59fd52ff94d",
+        "0af6d0ae830149fdc895c725ef8eba8cc9980a4c288c23898cf4b767c329700e"
+      ],
+      "secret": "034f4b32e89829562153366099237ba3a4c6377c69da1ca2237f9d67999199b7",
+      "seed": "0202020202020202020202020202020202020202020202020202020202020202",
+      "shares_sent": {
+        "1": "00c48a0d29fd6f0d651abcbc54d0f2f0807f00ebc891518646b229ed3b63956e",
+        "2": "0bbb5abbacfeb90b2db083e2445fad7d4a170b37f11d750fd3a6e154fe8d057c",
+        "3": "06b22b6a30000308f6464b0833ee6809fed01ba576b1fbc3088935a264c0a19d"
+      },
+      "signature_key": "ca058f84c0592fe16152a9670bda804fc05a978dc62ff8b71ef04e1298f29f3e",
+      "trustee_id": 2,
+      "verification_key": "aef9ab0031dbac09f5af1ba263f0cf0def6c2763246964e79c59bbc47aba041f"
+    },
+    {
+      "certificate": {
+        "crypto_system": "EC",
+        "encryption_key": "684c0cec5ec8aefe39e56dd13ef1ce65ce1bd2c0e1b58f2ff3421162912b9e04",
+        "signature": {
+          "challenge": "0f1c200ea5ec20aeddf9b543170aa6c2294ba8e7abb52063dceec3e221966769",
+          "response": "0c9844429d5061b32a5e7fa686ced186ef04aaa6bd490e6ce1e4b8f14fcfe3fa"
+        },
+        "signature_key": "268576262d8dfb8249b432af85ee7d62611419a067b5df74150e794fa531845c"
+      },
+      "certificate_nonce": "0629373d7de1701e5b1ff51c3c2500ee81d05590306a79c1be714347c50fc849",
+      "coefficient_nonces": [
+        "074e0ff5c1e81ae89e1bc0a2bd1846e0cff0ab79841afaae075b60ff7b265767",
+        "008a617155c9aa420cfdc43c40a75c1fbeb15410a1491c7720cc5196cd2ed9ed"
+      ],
+      "coefficients": [
+        {
+          "coefficient": "425d1e62d645e81d54b09efda2487d24b61f05c8d8983a07ac3f7cd8c8bfea50",
+          "signature": {
+            "challenge": "044ce1e10b45b6dbc6b3177e97eaba6e180b1b0ed953095aeb991e06f666f065",
+            "response": "080eeae7df5ad4085fe8c95f4c7d9dc2b70ed11bcbb9edd457e18f6624b5a7ff"
+          }
+        },
+        {
+          "coefficient": "1e43b343eff513062003cabeaefe4b78134cf2f883884168968b6d7308931804",
+          "signature": {
+            "challenge": "0eea5e5eb6921ed7c9fbb9628b36186f00f07751836e545a4119449bc90eb4f8",
+            "response": "0656eb13dd6a04ddb37e3099ef113e1c7f3463c0be5c32f92af5c93df0988362"
+          }
+        }
+      ],
+      "encryption_key": "684c0cec5ec8aefe39e56dd13ef1ce65ce1bd2c0e1b58f2ff3421162912b9e04",
+      "scalars": [
+        "0c3cd28140eaef928674ceb377fd51f47845eeb3037ba48ed307b50a445a64f2",
+        "0e58524aea54d43d0ee25f3804a8ce945a472dd6d8fe007e7f9d4c4f1647417d"
+      ],
+      "secret": "049553debef953fc0cb483ae86ba225246dc775ed001ce060f9273430efc4fe9",
+      "seed": "0303030303030303030303030303030303030303030303030303030303030303",
+      "shares_sent": {
+        "1": "0a9524cc2b3fc3cf95572deb7ca62088bdae22ab39820836fa929e3efdabd282",
+        "2": "08ed77171594980ca4398d23814eef1d031656a36f886bdf221d8773b6fd4012",
+        "3": "0745c961ffe96c49b31bec5b85f7bdb1487e8a9ba58ecf8749a870a8704eada2"
+      },
+      "signature_key": "268576262d8dfb8249b432af85ee7d62611419a067b5df74150e794fa531845c",
+      "trustee_id": 3,
+      "verification_key": "7022e17fd006e2d98d0b019181227ea034779610e6e72a464d659d77c0038c2d"
+    }
+  ]
+}

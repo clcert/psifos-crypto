@@ -1,0 +1,62 @@
+{
+  "name": "@clcert/psifos-crypto",
+  "version": "1.0.0",
+  "description": "Criptografia de cliente de Psifos (Z_p y curva eliptica), compartida por psifos-frontend y psifos-council",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clcert/psifos-crypto.git"
+  },
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./zp": {
+      "types": "./types/zp.d.ts",
+      "default": "./src/zp/index.js"
+    },
+    "./ec": {
+      "types": "./types/ec.d.ts",
+      "default": "./src/ec/index.js"
+    },
+    "./ec/benchmark": {
+      "types": "./types/benchmark.d.ts",
+      "default": "./src/ec/benchmark.js"
+    },
+    "./workers/decrypt": "./src/workers/decrypt.worker.js",
+    "./workers/booth": "./src/workers/booth.worker.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "types",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm test && npm run typecheck && npm pack --dry-run",
+    "sync:vectors": "node scripts/sync-ec-vectors.mjs"
+  },
+  "dependencies": {
+    "@noble/curves": "2.3.0",
+    "@noble/hashes": "2.3.0",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

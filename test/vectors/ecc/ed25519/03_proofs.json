@@ -1,0 +1,308 @@
+{
+  "curve": "ed25519",
+  "mutated": [
+    {
+      "ciphertext": {
+        "alpha": "1f6c8f0eeba443398f7480b8a0f6bdef1eba9a924f6f5ced61968b6be3311011",
+        "beta": "c9fff9fd846b21f038b32847d6d1fb0e15f0416f9be79c47efccad2a19094784"
+      },
+      "expect": false,
+      "label": "response alterado en la sub-prueba 0",
+      "proof": [
+        {
+          "challenge": "0f68b655e32c014a2dcdcced11be2ad960a4a943da730b2591b1b8d93033cc9e",
+          "commitment": {
+            "A": "f64d80f70eb59e82a5ac4298663b41def2e4150916136acae2e5f40f0bb195cc",
+            "B": "b82038d20330a5e1b01dcac81f00f5d7502b5dd7e2114bf59bd31d173ed8fd32"
+          },
+          "response": "0a4859a526986efff70242cea3c26c403d7780d34a3f5762699776d4a7b3cf29"
+        },
+        {
+          "challenge": "02a0b3c150df567041b6387987d2b95087bd3a98c74b5fd18a412814959ca38c",
+          "commitment": {
+            "A": "258cea563a99865562559168827e4b3e42721babbaf09712c28bda729ef13872",
+            "B": "e6ba565ac45d5a0145f69eaee27ea072bab2454e3be6c8f7adbc250e74840247"
+          },
+          "response": "0a89a6ab0d7772ff4da6405d289b9b10141e49389a8b7a30415f06686b1f6fdb"
+        }
+      ]
+    },
+    {
+      "ciphertext": {
+        "alpha": "1f6c8f0eeba443398f7480b8a0f6bdef1eba9a924f6f5ced61968b6be3311011",
+        "beta": "c9fff9fd846b21f038b32847d6d1fb0e15f0416f9be79c47efccad2a19094784"
+      },
+      "expect": false,
+      "label": "challenge alterado en la sub-prueba 1",
+      "proof": [
+        {
+          "challenge": "0f68b655e32c014a2dcdcced11be2ad960a4a943da730b2591b1b8d93033cc9e",
+          "commitment": {
+            "A": "f64d80f70eb59e82a5ac4298663b41def2e4150916136acae2e5f40f0bb195cc",
+            "B": "b82038d20330a5e1b01dcac81f00f5d7502b5dd7e2114bf59bd31d173ed8fd32"
+          },
+          "response": "0a4859a526986efff70242cea3c26c403d7780d34a3f5762699776d4a7b3cf28"
+        },
+        {
+          "challenge": "02a0b3c150df567041b6387987d2b95087bd3a98c74b5fd18a412814959ca38d",
+          "commitment": {
+            "A": "258cea563a99865562559168827e4b3e42721babbaf09712c28bda729ef13872",
+            "B": "e6ba565ac45d5a0145f69eaee27ea072bab2454e3be6c8f7adbc250e74840247"
+          },
+          "response": "0a89a6ab0d7772ff4da6405d289b9b10141e49389a8b7a30415f06686b1f6fdb"
+        }
+      ]
+    },
+    {
+      "ciphertext": {
+        "alpha": "1f6c8f0eeba443398f7480b8a0f6bdef1eba9a924f6f5ced61968b6be3311011",
+        "beta": "c9fff9fd846b21f038b32847d6d1fb0e15f0416f9be79c47efccad2a19094784"
+      },
+      "expect": false,
+      "label": "commitment A alterado en la sub-prueba 0",
+      "proof": [
+        {
+          "challenge": "0f68b655e32c014a2dcdcced11be2ad960a4a943da730b2591b1b8d93033cc9e",
+          "commitment": {
+            "A": "cfe3933097488951d82565dcbca904181a01101f5420c4703631d170cc6b9b66",
+            "B": "b82038d20330a5e1b01dcac81f00f5d7502b5dd7e2114bf59bd31d173ed8fd32"
+          },
+          "response": "0a4859a526986efff70242cea3c26c403d7780d34a3f5762699776d4a7b3cf28"
+        },
+        {
+          "challenge": "02a0b3c150df567041b6387987d2b95087bd3a98c74b5fd18a412814959ca38c",
+          "commitment": {
+            "A": "258cea563a99865562559168827e4b3e42721babbaf09712c28bda729ef13872",
+            "B": "e6ba565ac45d5a0145f69eaee27ea072bab2454e3be6c8f7adbc250e74840247"
+          },
+          "response": "0a89a6ab0d7772ff4da6405d289b9b10141e49389a8b7a30415f06686b1f6fdb"
+        }
+      ]
+    }
+  ],
+  "public_key": {
+    "crypto_system": "EC",
+    "curve": "ed25519",
+    "y": "9337b2f35b0064a41ed90dc3991a5ef43951b19b7ed9590b6f9681536aae4f6c"
+  },
+  "secret_key": "08c97bd8e4bd9316a932e995bd180c85606868d40d9732cb6fe0998e3a492866",
+  "valid": [
+    {
+      "ciphertext": {
+        "alpha": "fcbc519f1c4119243fca9c633af9e4f108f7dcba3e76ff88bcf53a75411ea0c7",
+        "beta": "857fd8b92344910bbbb6a49d71e37e8007f23eb2a73d8d994f2671c95e29e53b"
+      },
+      "expect": true,
+      "label": "binaria, valor 0",
+      "num_candidates": 2,
+      "proof": [
+        {
+          "challenge": "0c985d62de3024e7a4d239fa2c71b3606f1e7a90c3d516b48a23e669cd2ac920",
+          "commitment": {
+            "A": "74040276476965c9f57befec2a3c7c7416e7f2fb424957d1dac2107a7ad0e635",
+            "B": "9a85dcefa0d9ba003c3e4a8b0587edf624ee276bc58c537d73b25d3bbc9a8def"
+          },
+          "response": "0663b9598269da2945d74b12478a4d6f4df5436d0f034841f229597dd40ca051"
+        },
+        {
+          "challenge": "0c3a02dc8bbde82488f51c5b613e7737d60b756755cd18f1cf983ed5f843774c",
+          "commitment": {
+            "A": "fcdfe61fd2ae23d285006c532766521f737b0fab033e06c95e4226d54b228e13",
+            "B": "8d0fd769e66143975781f260a3ac9e219c707ec97032191071e3f9a33f01c570"
+          },
+          "response": "07a0bd4c2e45439dbe4dfbc6fafde1b29773051f25e00bd4d26128cf09189ace"
+        }
+      ],
+      "randomness": "0abecada7bb61d55c40c49e242e835e9cb410f6af430e2a5fb70f2a66c5ec18c",
+      "real_index": 0
+    },
+    {
+      "ciphertext": {
+        "alpha": "763d473235c317c0ff2c328c53db8ba572b7b53224e0f7b4513420cf86b771a5",
+        "beta": "f8c10859cfa2b055317300266f8b60011d38c88b4dfd4f03c4b0d0767bf8ab17"
+      },
+      "expect": true,
+      "label": "binaria, valor 1",
+      "num_candidates": 2,
+      "proof": [
+        {
+          "challenge": "03a00e16b7cf937c2af81f8c945bdcec91c2638c14949524ff4c0a3dc41cfda9",
+          "commitment": {
+            "A": "33edc696be55f707e8cc1ff60f4e180a779347e09c2066626ed777d82a1ec933",
+            "B": "436234efc5051bab6f48fc2a0143363987cb0fc07740d51de50a8318dce80998"
+          },
+          "response": "0abcde66eca160333d7b1f9b4b041b41b889b43e3f352c4c72b64307f7c543cd"
+        },
+        {
+          "challenge": "0419dfa33c3b81933363125188d526bdbad371aa1fa67a03bbd6fcd1e966d13c",
+          "commitment": {
+            "A": "28b3b16b61453312df503254783c0edba389f7cbf4c0b0623821f1133fd14fb5",
+            "B": "6031fec071e8ca69f1a018c8db018716b603b0bb9b81f5e8c48819d1c0439ef2"
+          },
+          "response": "09d09be0ad6a8139654de3f0fff51d4c0cf10ed11831b2a99cc66e01a2249338"
+        }
+      ],
+      "randomness": "081f2bcfe662bbeed41cbff7a2b86b11d93cddfc0359b989fcd014e4b72073c5",
+      "real_index": 1
+    },
+    {
+      "ciphertext": {
+        "alpha": "b020fdb24e0e95189db89ad90a7ed67d3ab5ac0e1ae7f626e3e439025dc8db11",
+        "beta": "46c485ca052dc0a5962e1f5aec557befed2a525418734dae0577f63311c00bb9"
+      },
+      "expect": true,
+      "label": "cinco candidatos, valor 0",
+      "num_candidates": 5,
+      "proof": [
+        {
+          "challenge": "07c782385005fa02f02d6659970ecbc3833fb10e6cad9335dda6263e0e46bbd7",
+          "commitment": {
+            "A": "50c7c476d9db9ccf619c503b1eeb6a6bef350d4bdfe643fb74b8d2c33110fe0d",
+            "B": "986105f7ca771ddd2a64cbc36bb47f061f27cf82e5d28b8e31cf5b3b47627629"
+          },
+          "response": "0b81af5e1668c78e0b6e3d618358d9b562695f917a5524f9d249347bf3b0cd19"
+        },
+        {
+          "challenge": "071eb27e3995e74f79cf895e742693a47521e41baaaf19e9c9cbb3cb0658b1fc",
+          "commitment": {
+            "A": "a9cb9a00e4eb45b2d7c0019c86a2c202965aea575814a45a436bfe21720582b5",
+            "B": "a5476ab4b89b0dad46b650169298b934297453fbf93f27aef526ff1d19923731"
+          },
+          "response": "05f6c73c8a7b226489096a8d8d5dfc87a14605c4b216ef0dfb3fb5db6c3c274b"
+        },
+        {
+          "challenge": "00395352af71c00c8407e9760fb4073756505c73fda87f3c7d050873a96a9e63",
+          "commitment": {
+            "A": "0d9aecafbd79279616059d047011207807ecf4cb559c3eac161f981840ff6ccf",
+            "B": "4a027c6fa759ff577e3846cf35cea52d702bf518f2f2117093b442eca709850f"
+          },
+          "response": "05903c5b0a370083de6e7a46d193c9ae1f7f9e4e091959c6d34eb50eb6f8a81b"
+        },
+        {
+          "challenge": "08bc9d8f63aec51101bee2e4182531df4dc9ebfd73c579f75aaf4909ae5027a5",
+          "commitment": {
+            "A": "b09dae11d71d994c7940d8118f912cca5a2e6cb9083dd27d5044ea6bb47b266b",
+            "B": "4094371cd3df58d0c351d1dc6cbb952b2e358c647adcc25eacea3e661b9733b9"
+          },
+          "response": "0c71ff19969e1107e74261b3b63a8a107ad85b5803809c7d40fedd3abc58af3b"
+        },
+        {
+          "challenge": "0962aad230c52bf93c7cb6b1d4426f19822347950965837a6c6bd022cc53d91d",
+          "commitment": {
+            "A": "67af56133132afcfab156dce03ddf31924167858f3e5379e7875e00277995792",
+            "B": "d869f9ba331ae0bc933e707510b2629e683866ec3456ecfade38b8bc366bac10"
+          },
+          "response": "04212a0d6da08ad8f79cd74a1fac085705f01999940fc91924da4627813cb96a"
+        }
+      ],
+      "randomness": "0b7d7dd93cb73cd52bf8a7e28e68e351cc032197c9de34575cdca41b2bcbcfc2",
+      "real_index": 0
+    },
+    {
+      "ciphertext": {
+        "alpha": "0b62836a8dd4c66e15a37fe7283c9ecbdb78bd67e01b07e0d520419a587cc412",
+        "beta": "20f4505699e9b4e52a66581389f20f59379a077c82060201190f99baa0704ef6"
+      },
+      "expect": true,
+      "label": "cinco candidatos, valor 2",
+      "num_candidates": 5,
+      "proof": [
+        {
+          "challenge": "08ed7608b9fe2abe70b79dee0c292792d548c87b4725eb503f05370373c7707a",
+          "commitment": {
+            "A": "83ceafb767fa1c9098e7084feac8e209d4f0b9a184e411ffb33b6a868ad7c567",
+            "B": "5be9f16e3eaf90faac10e46b7483533b79e7a59f62090bfc0ccb9d3739bbaaa6"
+          },
+          "response": "09f46c46f0be75d354eb496f98cc6f0463085640178d0347833ef2e5f1ab3dbd"
+        },
+        {
+          "challenge": "0e97e99a1b2e71b042efc905d2c9ce48e37b4ee54612547a02327a7eaf5263ae",
+          "commitment": {
+            "A": "2a50177e6b692c490c0912f419275e4074989eda61bddf1337cd8dd2c2f82a5e",
+            "B": "2008f20b62ea401d7d82dacca0604ba694b25ce6327de49a8f035321e9f30fa4"
+          },
+          "response": "0fed83093b082e9ed07841cfcfebbb9f7182799b1ed35a639cf02da1c0b5ed6e"
+        },
+        {
+          "challenge": "0837968522c75f863e51aeee0326ce8982b7d3edcc3227650279a12a4d6cb615",
+          "commitment": {
+            "A": "9d63a0283079d44e32027cd7d4e4ec6c94b1649fbe5d2fb90ea7078cf1d71267",
+            "B": "43612ac8fe10d027c1c6a46e683559651bbd7a87e5f4962e5daab7a92f670e0d"
+          },
+          "response": "0ba164f42160aec0914bacac182f3cc94e94f0a0b21ab624c5a91c245e1e2109"
+        },
+        {
+          "challenge": "0a56628f79b53779a4f76546a56c08a0c2f16ebdaa39201887cf89ebfb0f3332",
+          "commitment": {
+            "A": "ff3befc1926eb7137cdfd4c64dc174b4fc36e9be5cec4a992b299253e7240008",
+            "B": "4fe571eeae79e04024d66d001c7e1fe88e3d9ea4796c20c3921ec5e25343f110"
+          },
+          "response": "03fe0a58d1744f5d70a4a3904036d07f98a56a3819375580d2fac7a0ce7b702c"
+        },
+        {
+          "challenge": "00af70fe888f3c85ab92919ebe07d673cd768b95712f244d249a843edddfaa8a",
+          "commitment": {
+            "A": "9fc524688573d0c493bf7eb0f905c36695248c491cf76755397d642e008e4aec",
+            "B": "5d83f039cba1e00c2a0b138037027adce673f4f13e5e040d4c894a5c2e2361dd"
+          },
+          "response": "0448bb64396b272c1a7ffb47ab8eed2d6a7ef49205a5eacb4eb045a3d1654cbc"
+        }
+      ],
+      "randomness": "012cce5a5a0130b3c2a43f1b2cdeed6b96a0df3c077d0722ca8e13c8a7365783",
+      "real_index": 2
+    },
+    {
+      "ciphertext": {
+        "alpha": "a94bda5a8cf8ac3d40aca431f36c559c7ca54b2b035cc544f69825d82aa0d023",
+        "beta": "dd312afca4787d33aa000ef1b08b1d07f8f8a11e43038a5ec1161a924c47260e"
+      },
+      "expect": true,
+      "label": "cinco candidatos, valor 4",
+      "num_candidates": 5,
+      "proof": [
+        {
+          "challenge": "0cc30e2462dffee7adb1e16d2096b8d23bbd06c7536000c6fa9e9ff7b15a85fd",
+          "commitment": {
+            "A": "79c421a10ccdd85dd85cdb8ba5d68a545691d178897ff0f445f100da07482575",
+            "B": "8f9189a98491d7ba81c5fbdfdb2f64063884294595a584cd3a84d51011905da3"
+          },
+          "response": "000ebaeb818891ac6b045ae8fbfb07b78168031614815a47a43accc9a1000139"
+        },
+        {
+          "challenge": "08c621480013d33e240b4b5a7676b50f2cafa898ed6329ce42bf51428a6047be",
+          "commitment": {
+            "A": "c8756416e0dabfee54061e2bb91da6a40756786fcdd1159dcc768fb5b38e6152",
+            "B": "0fa7dd83ff45c8c37cd2c41cbbdf2c221d7892539335b11c4700af106d0fefd8"
+          },
+          "response": "05126f7eb7815378cdae514cc62a09321faa0bc8c865ec0681e33d561aaac29f"
+        },
+        {
+          "challenge": "014d35d408bd7d7602d55eef32af9933ba7f1fc974a7c1617c8f63b3d6e7d619",
+          "commitment": {
+            "A": "271037565918f75e4b0ba434a852112071a2d25e25a3a379aa625833adf031ed",
+            "B": "9415ba596a2ebaeb68c8e513b609e42953a6a237fd06d41854f12525536bdaad"
+          },
+          "response": "039fd1b15391f87bf45907f4ce26b39538f5654c541eb0f63390b700c243708c"
+        },
+        {
+          "challenge": "0b41a0334e16ae452c11dc5703d8b5e35d4a456b4e2e6cc8a03718435ad8f80d",
+          "commitment": {
+            "A": "1c3634dbd9ff81152b4db7697efae8bcae0cee92db21d5ba03e5a5463eb4c2c1",
+            "B": "504098e59d88dfe7bc85853e3f718ba18cbb3a2ae465589ab81fef1981da4abb"
+          },
+          "response": "053ea3e85a21cd290c48ad8e4182335ff0c9b308c475b2e3b202674b9a872367"
+        },
+        {
+          "challenge": "09feae6a1daaa5e91623c85d8611668300cd8861f049bd2713fecc250d3f16f4",
+          "commitment": {
+            "A": "7292b9c7005fcd3c492020ef27125406cad0c157e8b05a3a20a1919bb7172b40",
+            "B": "5e59694d427bfed42c19778abbd69352b6d2440c22a68d2639bb29d2b3f83202"
+          },
+          "response": "0909b94488cc82254eabdf49b09d564c83203907f6c868088bef649e26415382"
+        }
+      ],
+      "randomness": "0729980bd6b18ed0efc1fa63abf22ea1da00faf21bd14eff2207c0eb3f2dbd65",
+      "real_index": 4
+    }
+  ]
+}

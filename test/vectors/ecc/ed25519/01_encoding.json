@@ -1,0 +1,109 @@
+{
+  "cofactor": 8,
+  "curve": "ed25519",
+  "generator": "5866666666666666666666666666666666666666666666666666666666666666",
+  "identity": "0100000000000000000000000000000000000000000000000000000000000000",
+  "invalid_points": [
+    {
+      "reason": "longitud corta",
+      "value": "c0f1225584444ec730446e231390781ffdd2f256e9fcbeb2f40dddc2c2233d"
+    },
+    {
+      "reason": "longitud larga",
+      "value": "c0f1225584444ec730446e231390781ffdd2f256e9fcbeb2f40dddc2c2233d7f00"
+    },
+    {
+      "reason": "mayusculas",
+      "value": "C0F1225584444EC730446E231390781FFDD2F256E9FCBEB2F40DDDC2C2233D7F"
+    },
+    {
+      "reason": "no es hex",
+      "value": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+      "reason": "coordenada fuera del campo o fuera de curva",
+      "value": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    {
+      "reason": "punto de orden pequeno",
+      "value": "ecffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f"
+    },
+    {
+      "reason": "punto de orden pequeno",
+      "value": "0000000000000000000000000000000000000000000000000000000000000080"
+    },
+    {
+      "reason": "punto de orden pequeno",
+      "value": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "reason": "punto de orden pequeno",
+      "value": "26e8958fc2b227b045c3f489f2ef98f0d5dfac05d3c63339b13802886d53fc05"
+    },
+    {
+      "reason": "punto de orden pequeno",
+      "value": "c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac037a"
+    }
+  ],
+  "invalid_scalars": [
+    {
+      "reason": ">= N",
+      "value": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    {
+      "reason": "longitud corta",
+      "value": "01"
+    }
+  ],
+  "order": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec",
+  "point_bytes": 32,
+  "scalar_bytes": 32,
+  "valid_points": [
+    {
+      "k": "0",
+      "point": "0100000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "k": "1",
+      "point": "5866666666666666666666666666666666666666666666666666666666666666"
+    },
+    {
+      "k": "2",
+      "point": "c9a3f86aae465f0e56513864510f3997561fa2c9e85ea21dc2292309f3cd6022"
+    },
+    {
+      "k": "3",
+      "point": "d4b4f5784868c3020403246717ec169ff79e26608ea126a1ab69ee77d1b16712"
+    },
+    {
+      "k": "7",
+      "point": "b862409fb5c4c4123df2abf7462b88f041ad36dd6864ce872fd5472be363c5b1"
+    },
+    {
+      "k": "1000",
+      "point": "e7caaa83373a94afae43fec59b447c99ba282b19a7616c24c785ad8966a1e10e"
+    },
+    {
+      "k": "7237005577332262213973186563042994240857116359379907606001950938285454250988",
+      "point": "58666666666666666666666666666666666666666666666666666666666666e6"
+    }
+  ],
+  "valid_scalars": [
+    {
+      "encoded": "0000000000000000000000000000000000000000000000000000000000000000",
+      "value": "0"
+    },
+    {
+      "encoded": "0000000000000000000000000000000000000000000000000000000000000001",
+      "value": "1"
+    },
+    {
+      "encoded": "0000000000000000000000000000000000000000000000000000000000000002",
+      "value": "2"
+    },
+    {
+      "encoded": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec",
+      "value": "7237005577332262213973186563042994240857116359379907606001950938285454250988"
+    }
+  ]
+}

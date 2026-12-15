@@ -1,0 +1,89 @@
+{
+  "cofactor": 1,
+  "curve": "ristretto255",
+  "generator": "e2f2ae0a6abc4e71a884a961c500515f58e30b6aa582dd8db6a65945e08d2d76",
+  "identity": "0000000000000000000000000000000000000000000000000000000000000000",
+  "invalid_points": [
+    {
+      "reason": "longitud corta",
+      "value": "02622ace8f7303a31cafc63f8fc48fdc16e1c8c8d234b2f0d6685282a90760"
+    },
+    {
+      "reason": "longitud larga",
+      "value": "02622ace8f7303a31cafc63f8fc48fdc16e1c8c8d234b2f0d6685282a907603100"
+    },
+    {
+      "reason": "mayusculas",
+      "value": "02622ACE8F7303A31CAFC63F8FC48FDC16E1C8C8D234B2F0D6685282A9076031"
+    },
+    {
+      "reason": "no es hex",
+      "value": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+      "reason": "coordenada fuera del campo o fuera de curva",
+      "value": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    }
+  ],
+  "invalid_scalars": [
+    {
+      "reason": ">= N",
+      "value": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    {
+      "reason": "longitud corta",
+      "value": "01"
+    }
+  ],
+  "order": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec",
+  "point_bytes": 32,
+  "scalar_bytes": 32,
+  "valid_points": [
+    {
+      "k": "0",
+      "point": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "k": "1",
+      "point": "e2f2ae0a6abc4e71a884a961c500515f58e30b6aa582dd8db6a65945e08d2d76"
+    },
+    {
+      "k": "2",
+      "point": "6a493210f7499cd17fecb510ae0cea23a110e8d5b901f8acadd3095c73a3b919"
+    },
+    {
+      "k": "3",
+      "point": "94741f5d5d52755ece4f23f044ee27d5d1ea1e2bd196b462166b16152a9d0259"
+    },
+    {
+      "k": "7",
+      "point": "44f53520926ec81fbd5a387845beb7df85a96a24ece18738bdcfa6a7822a176d"
+    },
+    {
+      "k": "1000",
+      "point": "fa36eb3fa5add2d1e61c7574b8b89178216cdbba70077e7bcd29f097ac2a6e74"
+    },
+    {
+      "k": "7237005577332262213973186563042994240857116359379907606001950938285454250988",
+      "point": "eaffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f"
+    }
+  ],
+  "valid_scalars": [
+    {
+      "encoded": "0000000000000000000000000000000000000000000000000000000000000000",
+      "value": "0"
+    },
+    {
+      "encoded": "0000000000000000000000000000000000000000000000000000000000000001",
+      "value": "1"
+    },
+    {
+      "encoded": "0000000000000000000000000000000000000000000000000000000000000002",
+      "value": "2"
+    },
+    {
+      "encoded": "1000000000000000000000000000000014def9dea2f79cd65812631a5cf5d3ec",
+      "value": "7237005577332262213973186563042994240857116359379907606001950938285454250988"
+    }
+  ]
+}
