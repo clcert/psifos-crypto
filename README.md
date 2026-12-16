@@ -64,6 +64,8 @@ No hace falta configurar nada. En desarrollo Vite pre-empaqueta la entrada princ
 
 ## Desarrollo
 
+La rama de desarrollo es `dev`: cada cambio va en una rama propia con un PR a `dev`. `main` solo recibe lo que se publica.
+
 ```sh
 npm install
 npm test             # vitest
@@ -86,8 +88,8 @@ npm run sync:vectors -- ../psifos-backend-op
 
 ## Publicar una versión
 
-1. Sube `version` en `package.json` y anota el cambio en `CHANGELOG.md`, en un PR a `main`.
-2. Tras el merge, crea el tag `vX.Y.Z` sobre `main`.
+1. En `dev`, sube `version` en `package.json` y anota el cambio en `CHANGELOG.md`.
+2. Abre un PR de `dev` a `main`. Tras el merge, crea el tag `vX.Y.Z` sobre `main`.
 3. El workflow `publish` corre los tests y publica en npm con *trusted publishing* y procedencia firmada. No hay token guardado, y nadie publica a mano.
 4. En cada app, un PR sube la versión exacta (`npm install --save-exact @clcert/psifos-crypto@X.Y.Z`), con su `npm test` y el E2E.
 
