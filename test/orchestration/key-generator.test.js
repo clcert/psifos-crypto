@@ -49,7 +49,7 @@ const zpParams = () => ({ p: ZP_P, q: ZP_Q, g: ZP_G, l: 2, t: 1 });
 function trusteeRoutes(params, { currentStep = 1, certificate, extra = {} } = {}) {
   return {
     [`GET /${SHORT}/trustee/crypto`]: () => ({
-      trustee: { name: "Custodio 1", username: "c1", trustee_login_id: "c1" },
+      trustee: { name: "Custodio 1", username: "c1" },
       trustee_crypto: { trustee_election_id: 1, current_step: currentStep },
     }),
     [`GET /${SHORT}/get-eg-params`]: () => ({ params: JSON.stringify(params) }),
@@ -164,6 +164,43 @@ describe("KeyGenerator.step_0 (generar y descargar la clave)", () => {
     expect(saveKeyFile).not.toHaveBeenCalled();
     expect(calls.setSecretKey).toBeUndefined();
     expect(calls.setDownloadFallbackContent).toBeUndefined();
+  });
+});
+
+describe("KeyGenerator: paso inicial del custodio", () => {
+  // El backend deja a todos los custodios en secret_key_step cuando el admin
+  // habilita la generacion de claves, y sin certificado hasta que suben su
+  // clave publica.
+  it("en secret_key_step ofrece generar la clave, no pide un archivo", async () => {
+    const { kg, calls } = makeKeyGenerator(trusteeRoutes(ecParams(), { currentStep: 1 }));
+
+    await kg.initParams();
+
+    expect(calls.setActualPhase).toEqual([1]);
+    expect(calls.setProcessFeedback.at(-1)).toBe("Clave Privada aún no generada");
+  });
+
+  it("con la sincronizacion en curso espera, sin ofrecer generar", async () => {
+    const { kg, calls } = makeKeyGenerator(trusteeRoutes(ecParams(), { currentStep: 2 }));
+
+    await kg.initParams();
+
+    expect(calls.setActualPhase).toEqual([2]);
+    expect(calls.setProcessFeedback.at(-1)).toBe("Esperando que se complete el proceso");
+  });
+});
+
+describe("KeyGenerator.downloadKey (volver a descargar)", () => {
+  it("nombra el archivo con el username del custodio", async () => {
+    const saveKeyFile = vi.fn(() => false);
+    const { kg } = makeKeyGenerator(trusteeRoutes(ecParams()), { saveKeyFile });
+    await kg.initParams();
+    kg.step_0();
+
+    kg.downloadKey();
+
+    expect(saveKeyFile).toHaveBeenCalledTimes(2);
+    expect(saveKeyFile.mock.calls[1][1]).toBe(`trustee_key_c1_${SHORT}.txt`);
   });
 });
 

@@ -589,16 +589,14 @@ export default class KeyGenerator extends Crypto {
           "Esperando que se complete el proceso"
         );
         //setTextButtonInit("Continuar proceso");
-      } else if (step === trusteeStep.secret_key_step) {
-        this.reactFunction("setActualPhase", 1);
-        this.reactFunction("setKeyAlreadyGenerated", true);
-        this.reactFunction(
-          "setProcessFeedback",
-          "Su clave ya fue generada. Para continuar, suba el archivo de clave privada que descargó anteriormente."
-        );
       } else {
+        // En secret_key_step el backend todavia no tiene certificado: lo guarda
+        // al subir la clave publica, y ese mismo paso avanza a certificates_step.
+        // Una clave descargada antes sin subir su clave publica no sirve, asi
+        // que siempre se ofrece generar una. Pedir el archivo aqui dejaba al
+        // custodio sin salida: checkSk no tiene certificado contra el cual
+        // validarlo y responde "Archivo incorrecto".
         this.reactFunction("setActualPhase", 1);
-        this.reactFunction("setKeyAlreadyGenerated", false);
         this.reactFunction(
           "setProcessFeedback",
           "Clave Privada aún no generada"
@@ -626,7 +624,7 @@ export default class KeyGenerator extends Crypto {
   downloadKey() {
     this.downloadSkToFile(
       "trustee_key_" +
-        this.trustee.trustee_login_id +
+        this.trustee.username +
         "_" +
         this.shortName +
         ".txt"

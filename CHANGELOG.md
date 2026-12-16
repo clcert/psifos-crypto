@@ -36,4 +36,6 @@ Primera versión como paquete. Reúne la crypto JS que estaba copiada en psifos-
 - `KeyGenerator.checkSk` rechazaba la clave correcta de un custodio EC al recargar la página, porque la verificaba por el camino Z_p.
 - Los workers asignan `globalThis.onmessage` en vez de `onmessage` a secas. Así se pueden importar fuera de un Worker: el Vitest del council importa `?worker` como un módulo normal y fallaba con `ReferenceError`.
 - `KeyGenerator.step_0` descargaba un archivo con la clave vacía cuando fallaba la generación del par. Ahora avisa por `onError` y se detiene.
+- En `secret_key_step`, `KeyGenerator` le decía al custodio que su clave ya estaba generada y le pedía el archivo, sin ofrecer generarla. Ese es el paso en que el backend deja a todos los custodios al habilitar la generación, y todavía no tiene certificado contra el cual validar un archivo, así que el custodio quedaba sin salida. Ahora ofrece generar la clave, como antes de julio de 2026. Se quitó la señal `setKeyAlreadyGenerated`.
+- `KeyGenerator.downloadKey` nombraba el archivo con `trustee_login_id`, que el backend ya no envía (`trustee_key_undefined_…`). Ahora usa `username`.
 - Para el council: el worker de la cabina leía `closed_options` y `excluding_groups`, que el backend ya no envía. Además, registraba en consola las respuestas del votante en claro.
